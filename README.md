@@ -66,26 +66,17 @@
 
 <kbd>
    <img width="300" alt="localhost_58576_(Samsung Galaxy A55)" src="https://github.com/user-attachments/assets/9f23ab55-8523-4028-9854-7a82737d60d8" />
-
 </kbd>
 &nbsp; &nbsp; &nbsp; &nbsp;
 <kbd>
    <img width="300"  alt="localhost_58576_(Samsung Galaxy A55) (3)" src="https://github.com/user-attachments/assets/71108499-948d-4636-b3b5-6b75b0e1ef76" />
 </kbd>
-
 <br><br>
 
 <kbd>
-
-   <img width="300"  alt="localhost_58576_(Samsung Galaxy A55) (4)" src="https://github.com/user-attachments/assets/d185706d-3031-4dc7-93b4-ae88801d1c47" />
-
-
+   <img width="300" alt="localhost_58576_(Samsung Galaxy A55)" src="https://github.com/user-attachments/assets/9f23ab55-8523-4028-9854-7a82737d60d8" />
 </kbd>
-
 &nbsp; &nbsp; &nbsp; &nbsp;
 <kbd>
-
-<img width="300" alt="localhost_58576_(Samsung Galaxy A55) (1)" src="https://github.com/user-attachments/assets/29216ec2-f54f-42de-bdaa-122b46f50355" />
-
-
+   <img width="300"  alt="localhost_58576_(Samsung Galaxy A55) (3)" src="https://github.com/user-attachments/assets/71108499-948d-4636-b3b5-6b75b0e1ef76" />
 </kbd>
