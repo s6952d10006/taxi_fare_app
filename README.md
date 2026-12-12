@@ -74,9 +74,9 @@
 <br><br>
 
 <kbd>
-   <img width="810" height="1800" alt="localhost_58576_(Samsung Galaxy A55) (1)" src="https://github.com/user-attachments/assets/14d6f63b-6b37-41a9-9c20-1de1fbb79710" />
+   <img width="300"  alt="localhost_58576_(Samsung Galaxy A55) (1)" src="https://github.com/user-attachments/assets/14d6f63b-6b37-41a9-9c20-1de1fbb79710" />
 </kbd>
 &nbsp; &nbsp; &nbsp; &nbsp;
 <kbd>
-  <img width="810" height="1800" alt="localhost_58576_(Samsung Galaxy A55) (2)" src="https://github.com/user-attachments/assets/5a22af2c-5bf8-4b3e-8cdc-f1270436e319" />
+  <img width="300"  alt="localhost_58576_(Samsung Galaxy A55) (2)" src="https://github.com/user-attachments/assets/5a22af2c-5bf8-4b3e-8cdc-f1270436e319" />
 </kbd>
